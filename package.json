@@ -1,0 +1,39 @@
+{
+  "name": "design-direction",
+  "version": "0.1.0",
+  "description": "A Claude Code skill and CLI that make an AI choose a specific visual direction (type, colour, layout) before it writes UI code.",
+  "type": "module",
+  "bin": {
+    "design-direction": "bin/design-direction.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src",
+    "skills",
+    ".claude-plugin",
+    "README.ru.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "design",
+    "ui",
+    "typography",
+    "color-palette",
+    "frontend",
+    "ai",
+    "cli"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cacawaca/design-direction.git"
+  }
+}

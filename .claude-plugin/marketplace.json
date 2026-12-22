@@ -1,0 +1,14 @@
+{
+  "name": "design-direction",
+  "description": "A design skill for AI assistants: choose a direction first, then write the UI",
+  "owner": {
+    "name": "cacawaca"
+  },
+  "plugins": [
+    {
+      "name": "design-direction",
+      "source": "./",
+      "description": "Twenty visual directions and a short process that keeps pages from looking like a template"
+    }
+  ]
+}
