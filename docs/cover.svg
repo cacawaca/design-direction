@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 478" width="1200" height="478" role="img" aria-label="design-direction: Makes an AI pick a visual direction before it codes">
+<clipPath id="c"><rect width="1200" height="478" rx="14"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1200" height="478" fill="#15181B"/>
+<rect width="1200" height="196" fill="#F0785A"/>
+<text x="48" y="104" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="76" font-weight="700" letter-spacing="-3" fill="#15181B">design-direction</text>
+<text x="51" y="156" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="29" fill="#15181B">Makes an AI pick a visual direction before it codes</text>
+<text x="1152" y="52" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" fill="#15181B">Design</text>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="19" fill="#B9C0C6">
+<text x="48" y="246" xml:space="preserve"><tspan fill="#F0785A">$</tspan><tspan fill="#fff"> npx github:cacawaca/design-direction suggest "Dashboard for solar energy sensors, watched at …</tspan></text>
+<text x="48" y="273" xml:space="preserve">night-instrument  9</text>
+<text x="48" y="300" xml:space="preserve">  A measuring device in a dark room: one live curve, warm markers, narrow labels.</text>
+<text x="48" y="327" xml:space="preserve">  Why:   energy +3, sensors +3, dashboard +3</text>
+<text x="48" y="354" xml:space="preserve">  Fonts: Sofia Sans Condensed, Martian Mono</text>
+<text x="48" y="381" xml:space="preserve">  Color: bg #06211F  text #E0F0EB  accent #FFB347</text>
+<text x="48" y="408" xml:space="preserve"></text>
+<text x="48" y="435" xml:space="preserve"><tspan fill="#7FD6A4">Next:</tspan> design-direction show night-instrument</text>
+</g>
+</g>
+</svg>
