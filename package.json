@@ -1,14 +1,14 @@
 {
   "name": "design-direction",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Claude Code skill and CLI that make an AI choose a specific visual direction (type, colour, layout) before it writes UI code.",
   "type": "module",
   "bin": {
-    "design-direction": "bin/design-direction.js"
+    "design-direction": "cli/design-direction.js"
   },
   "exports": "./src/index.js",
   "files": [
-    "bin",
+    "cli",
     "src",
     "skills",
     ".claude-plugin",

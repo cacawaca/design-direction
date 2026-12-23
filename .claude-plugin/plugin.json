@@ -1,6 +1,6 @@
 {
   "name": "design-direction",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Makes Claude choose a specific visual direction (type, colour, layout, one bold idea) before it writes UI code.",
   "license": "MIT",
   "keywords": [

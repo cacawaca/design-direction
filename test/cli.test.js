@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { suggest } from '../src/index.js';
 
-const BIN = fileURLToPath(new URL('../bin/design-direction.js', import.meta.url));
+const BIN = fileURLToPath(new URL('../cli/design-direction.js', import.meta.url));
 const run = (args, options) => spawnSync(process.execPath, [BIN, ...args], { encoding: 'utf8', ...options });
 const best = (brief) => { const [first] = suggest(brief); return first.score > 0 ? first.id : null; };
 const score = (brief, id) => suggest(brief).find((d) => d.id === id).score;
